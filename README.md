@@ -19,7 +19,10 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - Wetter-, Kalender-, Abfall- und Kamera-Kacheln (RTSP)
 - Antippen von Wetter, Kalender, Abfall und PV zeigt Details: Stundenverlauf, Monatsblatt, alle Abholtermine, Tageserträge
 - Verlauf für Licht, Steckdosen, Rollos und Heizung: wann etwas an war, Temperaturkurve, Heizzeit und Hinweis, wenn ein Raum nicht warm wird
-- Alarmmodus: Meldung am Panel und auf Wunsch aufs Handy (über den Dienst ntfy.sh, ohne Konto), wenn etwas eingeschaltet, ein Rollo bewegt oder eine Bewegung erkannt wird (kein Ersatz für eine Alarmanlage)
+- Alarmmodus: Meldung am Panel und auf Wunsch aufs Handy, wenn etwas eingeschaltet, ein Rollo bewegt oder eine Bewegung erkannt wird (kein Ersatz für eine Alarmanlage)
+- Urlaubsmodus: Lichter und Rollos schalten ungefähr so wie in den letzten zwei Wochen
+- Meldungen aufs Handy über den Dienst ntfy.sh, ohne Konto: Klingel, Alarm, kalter Raum, KNX getrennt, Abfuhr am nächsten Tag
+- Sicherung aller Einstellungen in eine verschlüsselte Datei und zurück, auch auf ein anderes Panel
 - Akku-Kameras der App YesIHome: letztes Bild auf der Kachel, Antippen weckt die Kamera (bisher mit einem Modell getestet)
 - PV-Kachel mit Leistung, Ertrag und Tageskurve: Sungrow direkt im Netzwerk oder über iSolarCloud, andere Wechselrichter über SunSpec Modbus TCP (noch nicht an Geräten anderer Hersteller getestet)
 - Hausverbrauch, Einspeisung und Netzbezug mit einem Shelly-Stromzähler (Pro 3EM, 3EM; noch nicht mit echtem Gerät getestet)
