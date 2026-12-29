@@ -10,6 +10,7 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 
 - Licht, Rollos, Heizung und Temperaturen als Kacheln, frei anzulegen am Panel
 - Zeitschaltung nach Uhrzeit oder Sonnenauf- und -untergang, auch einige Minuten davor oder danach
+- Roter Knopf „Alles aus“, der nur ausschaltet, und hervorgehobene Kacheln für das, was man täglich braucht
 - Mehrere Geräte mit einer Kachel schalten, Bewegungsmelder sperren (wenn der Melder ein Sperrobjekt hat)
 - Grundrisse je Etage, selbst gezeichnet oder als Bild, auf Wunsch in 3D
 - Eigene Startseite, Farben und Hintergrundbild, Kachelgröße je Kachel frei wählbar, wichtige Räume oben anheften
