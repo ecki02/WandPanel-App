@@ -23,7 +23,7 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - Akku-Kameras der App YesIHome: letztes Bild auf der Kachel, Antippen weckt die Kamera (bisher mit einem Modell getestet)
 - PV-Kachel mit Leistung, Ertrag und Tageskurve: Sungrow direkt im Netzwerk oder über iSolarCloud, andere Wechselrichter über SunSpec Modbus TCP (noch nicht an Geräten anderer Hersteller getestet)
 - Hausverbrauch, Einspeisung und Netzbezug mit einem Shelly-Stromzähler (Pro 3EM, 3EM; noch nicht mit echtem Gerät getestet)
-- Bedienung vom Handy im Heimnetz
+- Bedienung vom Handy im Heimnetz, auf Wunsch mit dem ganzen Bildschirm des Panels samt 3D-Ansicht und Einstellungen (eigene PIN, die Haustür bleibt gesperrt)
 - Updates direkt am Panel, ohne Anmeldung
 - Auf Wunsch PIN für Haustür, Kameras und Einstellungen
 
