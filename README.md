@@ -2,9 +2,9 @@
 
 Bedienoberfläche für KNX-Wandpanels mit Android, entwickelt für das GVS Smart Touch S10. Die App spricht direkt mit einer KNX-IP-Schnittstelle, ein Server ist nicht nötig.
 
-**[Neueste Version herunterladen (WandPanel.apk)](https://github.com/ecki02/WandPanel-App/releases/latest/download/WandPanel.apk)** · [Was ist neu?](https://github.com/ecki02/WandPanel-App/releases/latest)
+**[Neueste Version herunterladen (WandPanel.apk)](https://github.com/ecki02/WandPanel-App/releases/latest/download/WandPanel.apk)** · [Anleitung (PDF)](https://github.com/ecki02/WandPanel-App/releases/latest/download/Anleitung-WandPanel-und-Home-Assistant.pdf) · [Was ist neu?](https://github.com/ecki02/WandPanel-App/releases/latest)
 
-Hier liegt nur die fertige App, nicht der Quellcode.
+Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 
 ## Was sie kann
 
@@ -12,7 +12,7 @@ Hier liegt nur die fertige App, nicht der Quellcode.
 - Grundrisse je Etage, selbst gezeichnet oder als Bild, auf Wunsch in 3D
 - Eigene Startseite, Farben, Kachelgröße und Hintergrundbild
 - Türruf über SIP, zum Beispiel über eine FRITZ!Box, mit Sprechen und Tür öffnen
-- Bildschirmschoner mit Uhr, Wetter, Abfall, Terminen, Diashow oder Kamerabild
+- Bildschirmschoner mit Uhr, Wetter, Abfall, Terminen, PV-Leistung, Diashow oder Kamerabild
 - Wetter-, Kalender-, Abfall- und Kamera-Kacheln (RTSP)
 - PV-Kachel mit Leistung, Ertrag und Tageskurve: Sungrow direkt im Netzwerk oder über iSolarCloud, andere Wechselrichter über SunSpec Modbus TCP (noch nicht an Geräten anderer Hersteller getestet)
 - Hausverbrauch, Einspeisung und Netzbezug mit einem Shelly-Stromzähler (Pro 3EM, 3EM; noch nicht mit echtem Gerät getestet)
