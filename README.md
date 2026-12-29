@@ -9,6 +9,8 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 ## Was sie kann
 
 - Licht, Rollos, Heizung und Temperaturen als Kacheln, frei anzulegen am Panel
+- Zeitschaltung nach Uhrzeit oder Sonnenauf- und -untergang, auch einige Minuten davor oder danach
+- Mehrere Geräte mit einer Kachel schalten, Bewegungsmelder sperren (wenn der Melder ein Sperrobjekt hat)
 - Grundrisse je Etage, selbst gezeichnet oder als Bild, auf Wunsch in 3D
 - Eigene Startseite, Farben und Hintergrundbild, Kachelgröße je Kachel frei wählbar, wichtige Räume oben anheften
 - Türruf über SIP, zum Beispiel über eine FRITZ!Box, mit Sprechen, Tür öffnen und eigenem Klingelton
