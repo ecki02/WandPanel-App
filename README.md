@@ -10,8 +10,8 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 
 - Licht, Rollos, Heizung und Temperaturen als Kacheln, frei anzulegen am Panel
 - Grundrisse je Etage, selbst gezeichnet oder als Bild, auf Wunsch in 3D
-- Eigene Startseite, Farben, Kachelgröße und Hintergrundbild
-- Türruf über SIP, zum Beispiel über eine FRITZ!Box, mit Sprechen und Tür öffnen
+- Eigene Startseite, Farben und Hintergrundbild, Kachelgröße je Kachel frei wählbar, wichtige Räume oben anheften
+- Türruf über SIP, zum Beispiel über eine FRITZ!Box, mit Sprechen, Tür öffnen und eigenem Klingelton
 - Bildschirmschoner mit Uhr, Wetter, Abfall, Terminen, PV-Leistung, Diashow oder Kamerabild
 - Wetter-, Kalender-, Abfall- und Kamera-Kacheln (RTSP)
 - PV-Kachel mit Leistung, Ertrag und Tageskurve: Sungrow direkt im Netzwerk oder über iSolarCloud, andere Wechselrichter über SunSpec Modbus TCP (noch nicht an Geräten anderer Hersteller getestet)
