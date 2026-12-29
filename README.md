@@ -1,2 +1,41 @@
-# WandPanel-App
-Bedienoberfläche für KNX-Wandpanels mit Android (GVS Smart Touch S10), Download
+# WandPanel
+
+Bedienoberfläche für KNX-Wandpanels mit Android, entwickelt für das GVS Smart Touch S10. Die App spricht direkt mit einer KNX-IP-Schnittstelle, ein Server ist nicht nötig.
+
+**[Neueste Version herunterladen (WandPanel.apk)](https://github.com/ecki02/WandPanel-App/releases/latest/download/WandPanel.apk)** · [Was ist neu?](https://github.com/ecki02/WandPanel-App/releases/latest)
+
+Hier liegt nur die fertige App, nicht der Quellcode.
+
+## Was sie kann
+
+- Licht, Rollos, Heizung und Temperaturen als Kacheln, frei anzulegen am Panel
+- Grundrisse je Etage, selbst gezeichnet oder als Bild, auf Wunsch in 3D
+- Eigene Startseite, Farben, Kachelgröße und Hintergrundbild
+- Türruf über SIP, zum Beispiel über eine FRITZ!Box, mit Sprechen und Tür öffnen
+- Bildschirmschoner mit Uhr, Wetter, Abfall, Terminen, Diashow oder Kamerabild
+- Wetter-, Kalender-, Abfall- und Kamera-Kacheln (RTSP)
+- Bedienung vom Handy im Heimnetz
+- Auf Wunsch PIN für Haustür, Kameras und Einstellungen
+
+Getestet ist die App bisher nur auf dem S10 (Android 11, 1280 × 800). Die Oberfläche passt sich an andere Größen an, quer und hochkant.
+
+## Installieren
+
+Nötig sind ein PC im selben Netz und die [Android Platform-Tools](https://developer.android.com/tools/releases/platform-tools). `PANEL-IP` durch die Adresse des Panels ersetzen:
+
+```
+adb connect PANEL-IP:5555
+adb install -r WandPanel.apk
+adb shell pm grant de.wandpanel android.permission.RECORD_AUDIO
+adb shell appops set de.wandpanel SYSTEM_ALERT_WINDOW allow
+adb shell cmd package set-home-activity de.wandpanel/.MainActivity
+adb shell am start -n de.wandpanel/.MainActivity
+```
+
+Beim ersten Start die KNX-Schnittstelle suchen lassen. Danach am PC oder Handy `http://PANEL-IP:8080` öffnen und das ETS-Projekt hochladen.
+
+## Sicherheit
+
+Die Seite auf Port 8080 ist nur für das eigene Netz gedacht. Keine Portfreigabe im Router einrichten.
+
+Die App kommt ohne Gewähr. Sie ist ein privates Projekt und stammt nicht von GVS oder der KNX Association.
