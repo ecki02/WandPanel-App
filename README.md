@@ -15,6 +15,7 @@ Hier liegt nur die fertige App, nicht der Quellcode.
 - Bildschirmschoner mit Uhr, Wetter, Abfall, Terminen, Diashow oder Kamerabild
 - Wetter-, Kalender-, Abfall- und Kamera-Kacheln (RTSP)
 - PV-Kachel mit Leistung, Ertrag und Tageskurve: Sungrow direkt im Netzwerk oder über iSolarCloud, andere Wechselrichter über SunSpec Modbus TCP (noch nicht an Geräten anderer Hersteller getestet)
+- Hausverbrauch, Einspeisung und Netzbezug mit einem Shelly-Stromzähler (Pro 3EM, 3EM; noch nicht mit echtem Gerät getestet)
 - Bedienung vom Handy im Heimnetz
 - Updates direkt am Panel, ohne Anmeldung
 - Auf Wunsch PIN für Haustür, Kameras und Einstellungen
