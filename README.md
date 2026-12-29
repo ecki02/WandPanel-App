@@ -14,7 +14,9 @@ Hier liegt nur die fertige App, nicht der Quellcode.
 - Türruf über SIP, zum Beispiel über eine FRITZ!Box, mit Sprechen und Tür öffnen
 - Bildschirmschoner mit Uhr, Wetter, Abfall, Terminen, Diashow oder Kamerabild
 - Wetter-, Kalender-, Abfall- und Kamera-Kacheln (RTSP)
+- PV-Kachel mit Leistung, Ertrag und Tageskurve: Sungrow direkt im Netzwerk oder über iSolarCloud, andere Wechselrichter über SunSpec Modbus TCP (noch nicht an Geräten anderer Hersteller getestet)
 - Bedienung vom Handy im Heimnetz
+- Updates direkt am Panel, ohne Anmeldung
 - Auf Wunsch PIN für Haustür, Kameras und Einstellungen
 
 Getestet ist die App bisher nur auf dem S10 (Android 11, 1280 × 800). Die Oberfläche passt sich an andere Größen an, quer und hochkant.
