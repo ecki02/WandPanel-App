@@ -17,13 +17,14 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - Türruf über SIP, zum Beispiel über eine FRITZ!Box, mit Sprechen, Tür öffnen und eigenem Klingelton
 - Bildschirmschoner mit Uhr, Wetter, Abfall, Terminen, PV-Leistung, Diashow oder Kamerabild
 - Wetter-, Kalender-, Abfall- und Kamera-Kacheln (RTSP)
+- Akku-Kameras der App YesIHome: letztes Bild auf der Kachel, Antippen weckt die Kamera (bisher mit einem Modell getestet)
 - PV-Kachel mit Leistung, Ertrag und Tageskurve: Sungrow direkt im Netzwerk oder über iSolarCloud, andere Wechselrichter über SunSpec Modbus TCP (noch nicht an Geräten anderer Hersteller getestet)
 - Hausverbrauch, Einspeisung und Netzbezug mit einem Shelly-Stromzähler (Pro 3EM, 3EM; noch nicht mit echtem Gerät getestet)
 - Bedienung vom Handy im Heimnetz
 - Updates direkt am Panel, ohne Anmeldung
 - Auf Wunsch PIN für Haustür, Kameras und Einstellungen
 
-Getestet ist die App bisher nur auf dem S10 (Android 11, 1280 × 800). Die Oberfläche passt sich an andere Größen an, quer und hochkant.
+Getestet ist die App bisher nur auf dem S10 (Android 11, 1280 × 800). Ab Version 0.4.6 braucht sie ein 64-Bit-Gerät (arm64). Die Oberfläche passt sich an andere Größen an, quer und hochkant.
 
 ## Installieren
 
@@ -39,6 +40,10 @@ adb shell am start -n de.wandpanel/.MainActivity
 ```
 
 Beim ersten Start die KNX-Schnittstelle suchen lassen. Danach am PC oder Handy `http://PANEL-IP:8080` öffnen und das ETS-Projekt hochladen.
+
+## Verwendete Software
+
+Für YesIHome-Kameras enthält die App Teile von [Ha-CloudEdge-Meari](https://github.com/ajeanney/Ha-CloudEdge-Meari) (MIT) sowie Python über [Chaquopy](https://chaquo.com/chaquopy/) (MIT) mit `requests` (Apache 2.0) und `pycryptodome` (BSD / Public Domain). Die Lizenztexte liegen der App bei (`assets/lizenzen.txt`). WandPanel stammt nicht von YesIHome oder Meari.
 
 ## Sicherheit
 
