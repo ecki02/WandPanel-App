@@ -10,6 +10,8 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 
 - Licht, Rollos, Heizung und Temperaturen als Kacheln, frei anzulegen am Panel
 - Zeitschaltung nach Uhrzeit oder Sonnenauf- und -untergang, auch einige Minuten davor oder danach
+- Kachel „Sonne“ mit Auf- und Untergang; Antippen legt Schaltungen nach der Sonne an, die Zeiten stehen auch in der PV-Kurve
+- Störungen von KNX-Geräten (230 V fehlt, Überlast) stehen rot oben am Panel; Heizleistung in Prozent auf der Kachel
 - Roter Knopf „Alles aus“, der nur ausschaltet, und hervorgehobene Kacheln für das, was man täglich braucht
 - Für eine Kachel genügt eine Auswahl: Art, Name und alle passenden Gruppenadressen kommen aus dem ETS-Projekt
 - Mehrere Geräte mit einer Kachel schalten, Bewegungsmelder sperren (wenn der Melder ein Sperrobjekt hat)
@@ -22,7 +24,7 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - Verlauf für Licht, Steckdosen, Rollos und Heizung: wann etwas an war, Temperaturkurve, Heizzeit und Hinweis, wenn ein Raum nicht warm wird
 - Alarmmodus: Meldung am Panel und auf Wunsch aufs Handy, wenn etwas eingeschaltet, ein Rollo bewegt oder eine Bewegung erkannt wird (kein Ersatz für eine Alarmanlage)
 - Urlaubsmodus: Lichter und Rollos schalten ungefähr so wie in den letzten zwei Wochen
-- Meldungen aufs Handy über den Dienst ntfy.sh, ohne Konto: Klingel, Alarm, kalter Raum, KNX getrennt, Abfuhr am nächsten Tag
+- Meldungen aufs Handy über den Dienst ntfy.sh, ohne Konto: Klingel, Alarm, kalter Raum, Störung, KNX getrennt, Abfuhr am nächsten Tag
 - Sicherung aller Einstellungen in eine verschlüsselte Datei und zurück, auch auf ein anderes Panel
 - Akku-Kameras der App YesIHome: letztes Bild auf der Kachel, Antippen weckt die Kamera (bisher mit einem Modell getestet)
 - PV-Kachel mit Leistung, Ertrag und Tageskurve: Sungrow direkt im Netzwerk oder über iSolarCloud, andere Wechselrichter über SunSpec Modbus TCP (noch nicht an Geräten anderer Hersteller getestet)
