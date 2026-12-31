@@ -37,7 +37,7 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - Updates direkt am Panel, ohne Anmeldung
 - Auf Wunsch PIN für Haustür, Kameras und Einstellungen
 
-Getestet ist die App bisher nur auf dem S10 (Android 11, 1280 × 800). Ab Version 0.4.6 braucht sie ein 64-Bit-Gerät (arm64). Die Oberfläche passt sich an andere Größen an, quer und hochkant.
+Getestet ist die App bisher nur auf dem S10 (Android 11, 1280 × 800). Ab Version 0.8.2 läuft sie auf Geräten mit 64 Bit (arm64) und mit 32 Bit (ARM32, armeabi-v7a), zum Beispiel dem S7. Nötig ist Android 8 oder neuer. Auf einem echten S7 ist sie noch nicht getestet. Die Oberfläche passt sich an andere Größen an, quer und hochkant.
 
 ## Installieren
 
