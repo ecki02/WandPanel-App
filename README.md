@@ -2,7 +2,7 @@
 
 Bedienoberfläche für KNX-Wandpanels mit Android, entwickelt für das GVS Smart Touch S10. Die App spricht direkt mit einer KNX-IP-Schnittstelle, ein Server ist nicht nötig.
 
-**[Neueste Version herunterladen (WandPanel.apk)](https://github.com/ecki02/WandPanel-App/releases/latest/download/WandPanel.apk)** · [Anleitung (PDF)](https://github.com/ecki02/WandPanel-App/releases/latest/download/Anleitung-WandPanel-und-Home-Assistant.pdf) · [Was ist neu?](https://github.com/ecki02/WandPanel-App/releases/latest)
+**[Neueste Version herunterladen (WandPanel.apk)](https://github.com/ecki02/WandPanel-App/releases/latest/download/WandPanel.apk)** · [App fürs Android-Handy](https://github.com/ecki02/WandPanel-App/releases/download/handy/WandPanel-Handy.apk) · [Anleitung (PDF)](https://github.com/ecki02/WandPanel-App/releases/latest/download/Anleitung-WandPanel-und-Home-Assistant.pdf) · [Was ist neu?](https://github.com/ecki02/WandPanel-App/releases/latest)
 
 Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 
@@ -18,6 +18,7 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - „Wer war da?“: jedes Klingeln mit Uhrzeit und Foto der Türkamera, nur auf dem Panel gespeichert (Foto bisher nur mit nachgestellter Kamera getestet)
 - Roter Knopf „Alles aus“, der nur ausschaltet, und hervorgehobene Kacheln für das, was man täglich braucht
 - Für eine Kachel genügt eine Auswahl: Art, Name und alle passenden Gruppenadressen kommen aus dem ETS-Projekt
+- Kacheln eines GVS-Displays (S10, S3 …) aus dem ETS-Projekt übernehmen und weitere Funktionen gleich dazu auswählen (geprüft mit einem Projekt mit S10 und S3)
 - Mehrere Geräte mit einer Kachel schalten, Bewegungsmelder sperren (wenn der Melder ein Sperrobjekt hat)
 - Grundrisse je Etage, selbst gezeichnet oder als Bild, auf Wunsch in 3D
 - Eigene Startseite, Farben und Hintergrundbild, Kachelgröße je Kachel frei wählbar, wichtige Räume oben anheften
@@ -34,7 +35,8 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - PV-Kachel mit Leistung, Ertrag und Tageskurve: Sungrow direkt im Netzwerk oder über iSolarCloud, andere Wechselrichter über SunSpec Modbus TCP (noch nicht an Geräten anderer Hersteller getestet)
 - Hausverbrauch, Einspeisung und Netzbezug mit einem Shelly-Stromzähler (Pro 3EM, 3EM; noch nicht mit echtem Gerät getestet)
 - Apple Home: Licht, Rollos, Heizung und Temperaturen mit iPhone, iPad und Siri, ohne extra Server; die Haustür bleibt außen vor (geprüft mit einem Testprogramm, noch nicht mit einem echten iPhone)
-- Web-App fürs Handy im Heimnetz: Favoriten, Räume, Wetter, Termine, Einkaufsliste, Anmeldung per QR-Code; auf Wunsch mit dem ganzen Bildschirm des Panels samt 3D-Ansicht und Einstellungen (eigene PIN, die Haustür bleibt gesperrt)
+- [Eigene App fürs Android-Handy](https://github.com/ecki02/WandPanel-App/releases/download/handy/WandPanel-Handy.apk), findet das Panel im WLAN selbst (auf einem Handy noch nicht getestet, nur auf dem S10)
+- Web-App fürs Handy im Heimnetz: Favoriten, Räume, Wetter, Termine, Einkaufsliste, Anmeldung per QR-Code, Startseite und Menü je Handy frei anpassbar; auf Wunsch mit dem ganzen Bildschirm des Panels samt 3D-Ansicht und Einstellungen (eigene PIN, die Haustür bleibt gesperrt)
 - Updates direkt am Panel, ohne Anmeldung, auf Wunsch automatisch geladen
 - Auf Wunsch PIN für Haustür, Kameras und Einstellungen
 
