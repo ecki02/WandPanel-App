@@ -33,8 +33,9 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - Akku-Kameras der App YesIHome: letztes Bild auf der Kachel, Antippen weckt die Kamera (bisher mit einem Modell getestet)
 - PV-Kachel mit Leistung, Ertrag und Tageskurve: Sungrow direkt im Netzwerk oder über iSolarCloud, andere Wechselrichter über SunSpec Modbus TCP (noch nicht an Geräten anderer Hersteller getestet)
 - Hausverbrauch, Einspeisung und Netzbezug mit einem Shelly-Stromzähler (Pro 3EM, 3EM; noch nicht mit echtem Gerät getestet)
-- Bedienung vom Handy im Heimnetz, auf Wunsch mit dem ganzen Bildschirm des Panels samt 3D-Ansicht und Einstellungen (eigene PIN, die Haustür bleibt gesperrt)
-- Updates direkt am Panel, ohne Anmeldung
+- Apple Home: Licht, Rollos, Heizung und Temperaturen mit iPhone, iPad und Siri, ohne extra Server; die Haustür bleibt außen vor (geprüft mit einem Testprogramm, noch nicht mit einem echten iPhone)
+- Web-App fürs Handy im Heimnetz: Favoriten, Räume, Wetter, Termine, Einkaufsliste, Anmeldung per QR-Code; auf Wunsch mit dem ganzen Bildschirm des Panels samt 3D-Ansicht und Einstellungen (eigene PIN, die Haustür bleibt gesperrt)
+- Updates direkt am Panel, ohne Anmeldung, auf Wunsch automatisch geladen
 - Auf Wunsch PIN für Haustür, Kameras und Einstellungen
 
 Getestet ist die App bisher nur auf dem S10 (Android 11, 1280 × 800). Ab Version 0.8.2 läuft sie auf Geräten mit 64 Bit (arm64) und mit 32 Bit (ARM32, armeabi-v7a), zum Beispiel dem S7. Nötig ist Android 8 oder neuer. Auf einem echten S7 ist sie noch nicht getestet. Die Oberfläche passt sich an andere Größen an, quer und hochkant.
@@ -56,7 +57,7 @@ Beim ersten Start die KNX-Schnittstelle suchen lassen. Danach am PC oder Handy `
 
 ## Verwendete Software
 
-Für YesIHome-Kameras enthält die App Teile von [Ha-CloudEdge-Meari](https://github.com/ajeanney/Ha-CloudEdge-Meari) (MIT) sowie Python über [Chaquopy](https://chaquo.com/chaquopy/) (MIT) mit `requests` (Apache 2.0) und `pycryptodome` (BSD / Public Domain). Die Lizenztexte liegen der App bei (`assets/lizenzen.txt`). WandPanel stammt nicht von YesIHome oder Meari.
+Apple Home nutzt [HAP-Java](https://github.com/hap-java/HAP-Java) (MIT) mit Netty, JmDNS und Bouncy Castle, die QR-Codes zeichnet [ZXing](https://github.com/zxing/zxing) (Apache 2.0). Für YesIHome-Kameras enthält die App Teile von [Ha-CloudEdge-Meari](https://github.com/ajeanney/Ha-CloudEdge-Meari) (MIT) sowie Python über [Chaquopy](https://chaquo.com/chaquopy/) (MIT) mit `requests` (Apache 2.0) und `pycryptodome` (BSD / Public Domain). Die Lizenztexte liegen der App bei (`assets/lizenzen.txt`). WandPanel stammt nicht von YesIHome, Meari oder Apple und ist nicht von Apple zertifiziert.
 
 ## Sicherheit
 
