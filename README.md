@@ -32,6 +32,7 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - Urlaubsmodus: Lichter und Rollos schalten ungefähr so wie in den letzten zwei Wochen
 - Meldungen aufs Handy über den Dienst ntfy.sh, ohne Konto: Klingel, Alarm, kalter Raum, Störung, KNX getrennt, Abfuhr am nächsten Tag, Unwetter, viel Sonnenstrom, Küchen-Timer
 - Sicherung aller Einstellungen in eine verschlüsselte Datei und zurück, auch auf ein anderes Panel
+- Großes Kamerabild beim Klingeln, auf Wunsch zwei Kameras gleichzeitig (zwei bisher nur mit nachgebauten Kameras getestet)
 - Kameraton im großen Bild und auf Wunsch beim Klingeln, bei Kameras mit Mikrofon; bei YesIHome-Kameras mit Lautsprecher auch „Zum Sprechen halten“ (bisher nur mit nachgebauten Kameras getestet)
 - Blink-Kameras über die Blink-Cloud, inoffiziell und noch nicht mit einer echten Kamera getestet
 - Akku-Kameras der App YesIHome: letztes Bild auf der Kachel, Antippen weckt die Kamera (bisher mit einem Modell getestet)
