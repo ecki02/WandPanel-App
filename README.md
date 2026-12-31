@@ -17,6 +17,7 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - Betriebsart der Heizung je Raum: Komfort, Standby, Nacht, Frostschutz, auch nach Uhrzeit
 - „Wer war da?“: jedes Klingeln mit Uhrzeit und Foto der Türkamera, nur auf dem Panel gespeichert (Foto bisher nur mit nachgestellter Kamera getestet)
 - Roter Knopf „Alles aus“, der nur ausschaltet, und hervorgehobene Kacheln für das, was man täglich braucht
+- Tür oder Tor per Kachel öffnen, mit einstellbarem Impuls, Rückfrage oder PIN und Anzeige offen/geschlossen, nur direkt am Panel (noch nicht an einem echten Tor getestet)
 - Für eine Kachel genügt eine Auswahl: Art, Name und alle passenden Gruppenadressen kommen aus dem ETS-Projekt
 - Kacheln eines GVS-Displays (S10, S3 …) aus dem ETS-Projekt übernehmen und weitere Funktionen gleich dazu auswählen (geprüft mit einem Projekt mit S10 und S3)
 - Mehrere Geräte mit einer Kachel schalten, Bewegungsmelder sperren (wenn der Melder ein Sperrobjekt hat)
