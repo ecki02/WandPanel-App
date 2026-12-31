@@ -32,6 +32,8 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - Urlaubsmodus: Lichter und Rollos schalten ungefähr so wie in den letzten zwei Wochen
 - Meldungen aufs Handy über den Dienst ntfy.sh, ohne Konto: Klingel, Alarm, kalter Raum, Störung, KNX getrennt, Abfuhr am nächsten Tag, Unwetter, viel Sonnenstrom, Küchen-Timer
 - Sicherung aller Einstellungen in eine verschlüsselte Datei und zurück, auch auf ein anderes Panel
+- Kameraton im großen Bild und auf Wunsch beim Klingeln, bei Kameras mit Mikrofon; bei YesIHome-Kameras mit Lautsprecher auch „Zum Sprechen halten“ (bisher nur mit nachgebauten Kameras getestet)
+- Blink-Kameras über die Blink-Cloud, inoffiziell und noch nicht mit einer echten Kamera getestet
 - Akku-Kameras der App YesIHome: letztes Bild auf der Kachel, Antippen weckt die Kamera (bisher mit einem Modell getestet)
 - PV-Kachel mit Leistung, Ertrag und Tageskurve: Sungrow direkt im Netzwerk oder über iSolarCloud, andere Wechselrichter über SunSpec Modbus TCP (noch nicht an Geräten anderer Hersteller getestet)
 - Hausverbrauch, Einspeisung und Netzbezug mit einem Shelly-Stromzähler (Pro 3EM, 3EM; noch nicht mit echtem Gerät getestet)
@@ -62,7 +64,7 @@ Beim ersten Start die KNX-Schnittstelle suchen lassen. Danach am PC oder Handy `
 
 ## Verwendete Software
 
-Apple Home nutzt [HAP-Java](https://github.com/hap-java/HAP-Java) (MIT) mit Netty, JmDNS und Bouncy Castle, die QR-Codes zeichnet [ZXing](https://github.com/zxing/zxing) (Apache 2.0). Für YesIHome-Kameras enthält die App Teile von [Ha-CloudEdge-Meari](https://github.com/ajeanney/Ha-CloudEdge-Meari) (MIT) sowie Python über [Chaquopy](https://chaquo.com/chaquopy/) (MIT) mit `requests` (Apache 2.0) und `pycryptodome` (BSD / Public Domain). Die Lizenztexte liegen der App bei (`assets/lizenzen.txt`). WandPanel stammt nicht von YesIHome, Meari oder Apple und ist nicht von Apple zertifiziert.
+Apple Home nutzt [HAP-Java](https://github.com/hap-java/HAP-Java) (MIT) mit Netty, JmDNS und Bouncy Castle, die QR-Codes zeichnet [ZXing](https://github.com/zxing/zxing) (Apache 2.0). Für YesIHome-Kameras enthält die App Teile von [Ha-CloudEdge-Meari](https://github.com/ajeanney/Ha-CloudEdge-Meari) und dessen [Weiterentwicklung mit Sprechfunktion](https://github.com/DennisAppelman/Ha-CloudEdge-Meari) (MIT) sowie Python über [Chaquopy](https://chaquo.com/chaquopy/) (MIT) mit `requests` (Apache 2.0) und `pycryptodome` (BSD / Public Domain). Für Blink-Kameras ist der Ablauf von [blinkpy](https://github.com/fronzbot/blinkpy) (MIT) übernommen. Die Lizenztexte liegen der App bei (`assets/lizenzen.txt`). WandPanel stammt nicht von YesIHome, Meari, Blink oder Apple und ist nicht von Apple zertifiziert.
 
 ## Sicherheit
 
