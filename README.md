@@ -34,7 +34,7 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - Akku-Kameras der App YesIHome: letztes Bild auf der Kachel, Antippen weckt die Kamera (bisher mit einem Modell getestet)
 - PV-Kachel mit Leistung, Ertrag und Tageskurve: Sungrow direkt im Netzwerk oder über iSolarCloud, andere Wechselrichter über SunSpec Modbus TCP (noch nicht an Geräten anderer Hersteller getestet)
 - Hausverbrauch, Einspeisung und Netzbezug mit einem Shelly-Stromzähler (Pro 3EM, 3EM; noch nicht mit echtem Gerät getestet)
-- Apple Home: Licht, Rollos, Heizung und Temperaturen mit iPhone, iPad und Siri, ohne extra Server; die Haustür bleibt außen vor (geprüft mit einem Testprogramm, noch nicht mit einem echten iPhone)
+- Apple Home: Licht, Rollos, Heizung, Temperaturen und „Alles aus“ mit iPhone, iPad und Siri, ohne extra Server; die Haustür bleibt außen vor
 - [Eigene App fürs Android-Handy](https://github.com/ecki02/WandPanel-App/releases/download/handy/WandPanel-Handy.apk), findet das Panel im WLAN selbst (auf einem Handy noch nicht getestet, nur auf dem S10)
 - Web-App fürs Handy im Heimnetz: Favoriten, Räume, Wetter, Termine, Einkaufsliste, Anmeldung per QR-Code, Startseite und Menü je Handy frei anpassbar; auf Wunsch mit dem ganzen Bildschirm des Panels samt 3D-Ansicht und Einstellungen (eigene PIN, die Haustür bleibt gesperrt)
 - Updates direkt am Panel, ohne Anmeldung, auf Wunsch automatisch geladen
