@@ -17,7 +17,7 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - Betriebsart der Heizung je Raum: Komfort, Standby, Nacht, Frostschutz, auch nach Uhrzeit
 - „Wer war da?“: jedes Klingeln mit Uhrzeit und Foto der Türkamera, nur auf dem Panel gespeichert (Foto bisher nur mit nachgestellter Kamera getestet)
 - Roter Knopf „Alles aus“, der nur ausschaltet, und hervorgehobene Kacheln für das, was man täglich braucht
-- Tür oder Tor per Kachel öffnen, mit einstellbarem Impuls, Rückfrage oder PIN und Anzeige offen/geschlossen, nur direkt am Panel (noch nicht an einem echten Tor getestet)
+- Tür oder Tor per Kachel öffnen, mit einstellbarem Impuls, Rückfrage oder PIN und Anzeige offen/geschlossen, direkt am Panel oder nach Freigabe über Apple Home (noch nicht an einem echten Tor getestet)
 - Für eine Kachel genügt eine Auswahl: Art, Name und alle passenden Gruppenadressen kommen aus dem ETS-Projekt
 - Kacheln eines GVS-Displays (S10, S3 …) aus dem ETS-Projekt übernehmen und weitere Funktionen gleich dazu auswählen (geprüft mit einem Projekt mit S10 und S3)
 - Mehrere Geräte mit einer Kachel schalten, Bewegungsmelder sperren (wenn der Melder ein Sperrobjekt hat)
@@ -38,7 +38,7 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - Akku-Kameras der App YesIHome: letztes Bild auf der Kachel, Antippen weckt die Kamera (bisher mit einem Modell getestet)
 - PV-Kachel mit Leistung, Ertrag und Tageskurve: Sungrow direkt im Netzwerk oder über iSolarCloud, andere Wechselrichter über SunSpec Modbus TCP (noch nicht an Geräten anderer Hersteller getestet)
 - Hausverbrauch, Einspeisung und Netzbezug mit einem Shelly-Stromzähler (Pro 3EM, 3EM; noch nicht mit echtem Gerät getestet)
-- Apple Home: Licht, Rollos, Heizung, Temperaturen und „Alles aus“ mit iPhone, iPad und Siri, ohne extra Server; die Haustür bleibt außen vor
+- Apple Home: Licht, Rollos, Heizung, Temperaturen und „Alles aus“ mit iPhone, iPad und Siri, ohne extra Server; Türöffner und Tore nur, wenn man sie am Panel einzeln freigibt (noch nicht an einer echten Tür getestet)
 - [Eigene App fürs Android-Handy](https://github.com/ecki02/WandPanel-App/releases/download/handy/WandPanel-Handy.apk), findet das Panel im WLAN selbst (auf einem Handy noch nicht getestet, nur auf dem S10)
 - Klingeln am Android-Handy: Ton, Vollbild und Kamerabild, auch bei gesperrtem Handy, nur im Heimnetz und ohne Internetdienst (braucht die Handy-App ab 1.1)
 - Neustart von WandPanel oder dem ganzen Panel über die Einstellungen und vom Handy aus
