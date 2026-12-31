@@ -36,6 +36,8 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - Hausverbrauch, Einspeisung und Netzbezug mit einem Shelly-Stromzähler (Pro 3EM, 3EM; noch nicht mit echtem Gerät getestet)
 - Apple Home: Licht, Rollos, Heizung, Temperaturen und „Alles aus“ mit iPhone, iPad und Siri, ohne extra Server; die Haustür bleibt außen vor
 - [Eigene App fürs Android-Handy](https://github.com/ecki02/WandPanel-App/releases/download/handy/WandPanel-Handy.apk), findet das Panel im WLAN selbst (auf einem Handy noch nicht getestet, nur auf dem S10)
+- Klingeln am Android-Handy: Ton, Vollbild und Kamerabild, auch bei gesperrtem Handy, nur im Heimnetz und ohne Internetdienst (braucht die Handy-App ab 1.1)
+- Neustart von WandPanel oder dem ganzen Panel über die Einstellungen und vom Handy aus
 - Web-App fürs Handy im Heimnetz: Favoriten, Räume, Wetter, Termine, Einkaufsliste, Anmeldung per QR-Code, Startseite und Menü je Handy frei anpassbar; auf Wunsch mit dem ganzen Bildschirm des Panels samt 3D-Ansicht und Einstellungen (eigene PIN, die Haustür bleibt gesperrt)
 - Updates direkt am Panel, ohne Anmeldung, auf Wunsch automatisch geladen
 - Auf Wunsch PIN für Haustür, Kameras und Einstellungen
