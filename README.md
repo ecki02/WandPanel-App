@@ -23,7 +23,7 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - Mehrere Geräte mit einer Kachel schalten, Bewegungsmelder sperren (wenn der Melder ein Sperrobjekt hat)
 - Grundrisse je Etage, selbst gezeichnet oder als Bild, auf Wunsch in 3D
 - Eigene Startseite, Farben und Hintergrundbild, Kachelgröße je Kachel frei wählbar, wichtige Räume oben anheften
-- Türruf über SIP, zum Beispiel über eine FRITZ!Box, mit Sprechen, Tür öffnen und eigenem Klingelton
+- Türruf über SIP, zum Beispiel über eine FRITZ!Box, mit Sprechen, Tür öffnen und eigenem Klingelton; Klingelton, Lautsprecher und Mikrofon sind in der Lautstärke einstellbar, auch während des Gesprächs
 - Bildschirmschoner mit Uhr, Wetter, Abfall, Terminen, PV-Leistung, Diashow oder Kamerabild
 - Wetter-, Kalender-, Abfall- und Kamera-Kacheln (RTSP)
 - Antippen von Wetter, Kalender, Abfall und PV zeigt Details: Stundenverlauf, Monatsblatt, alle Abholtermine, Tageserträge
