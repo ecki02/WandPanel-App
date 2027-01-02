@@ -35,6 +35,8 @@ Hier liegen die fertige App und die Anleitung, nicht der Quellcode.
 - Großes Kamerabild beim Klingeln, auf Wunsch zwei Kameras gleichzeitig (zwei bisher nur mit nachgebauten Kameras getestet)
 - Kameraton im großen Bild und auf Wunsch beim Klingeln, bei Kameras mit Mikrofon; bei YesIHome-Kameras mit Lautsprecher auch „Zum Sprechen halten“ (bisher nur mit nachgebauten Kameras getestet)
 - Blink-Kameras über die Blink-Cloud, inoffiziell und noch nicht mit einer echten Kamera getestet
+- Tapo-Akku-Kameras im eigenen WLAN, inoffiziell und noch nicht mit einer echten Kamera getestet
+- Ansicht „Nach Art“: alle Lichter, Rollos, Heizungen oder Türen auf einer Seite
 - Akku-Kameras der App YesIHome: letztes Bild auf der Kachel, Antippen weckt die Kamera (bisher mit einem Modell getestet)
 - PV-Kachel mit Leistung, Ertrag und Tageskurve: Sungrow direkt im Netzwerk oder über iSolarCloud, andere Wechselrichter über SunSpec Modbus TCP (noch nicht an Geräten anderer Hersteller getestet)
 - Hausverbrauch, Einspeisung und Netzbezug mit einem Shelly-Stromzähler (Pro 3EM, 3EM; noch nicht mit echtem Gerät getestet)
